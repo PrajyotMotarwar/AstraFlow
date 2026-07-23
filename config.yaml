@@ -1,0 +1,7 @@
+seed: 42
+time_horizon: 120
+task_count: 20
+battery_capacity: 100.0
+bandwidth_capacity: 100.0
+difficulty: medium
+training_timesteps: 10000

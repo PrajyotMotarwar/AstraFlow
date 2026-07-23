@@ -1,0 +1,12 @@
+gymnasium>=1.0
+stable-baselines3>=2.5
+torch>=2.5
+ortools>=9.11
+numpy>=2.0
+pandas>=2.2
+plotly>=5.24
+streamlit>=1.40
+typer>=0.15
+pydantic>=2.9
+pyyaml>=6.0
+pytest>=8.3
